@@ -1,0 +1,5 @@
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+pyshp>=2.3
+basemap-data>=1.3.2  # optional for county choropleth
